@@ -110,10 +110,10 @@
   .reveal.visible { opacity: 1; transform: translateY(0); }
 
   /* Carousel */
-  .carousel { position: relative; max-width: 960px; margin: 1rem auto; background: var(--navy-deep); border-radius: 8px; overflow: hidden; box-shadow: 0 10px 40px rgba(31,56,100,0.15); }
+  .carousel { position: relative; max-width: 1100px; margin: 1rem auto; background: var(--navy-deep); border-radius: 8px; overflow: hidden; box-shadow: 0 10px 40px rgba(31,56,100,0.15); }
   .carousel-track { display: flex; transition: transform 0.6s cubic-bezier(0.4,0,0.2,1); }
-  .carousel-slide { min-width: 100%; margin: 0; position: relative; aspect-ratio: 16/10; background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%); display: flex; align-items: center; justify-content: center; }
-  .carousel-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .carousel-slide { min-width: 100%; margin: 0; position: relative; aspect-ratio: 3/2; background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%); display: flex; align-items: center; justify-content: center; }
+  .carousel-slide img { max-width: 100%; max-height: 100%; width: auto; height: 100%; object-fit: contain; display: block; margin: 0 auto; }
   .carousel-slide figcaption { position: absolute; bottom: 0; left: 0; right: 0; padding: 1rem 1.25rem; color: white; font-size: 0.95rem; background: linear-gradient(to top, rgba(10,31,61,0.92), rgba(10,31,61,0)); }
   .carousel-btn { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.9); border: none; width: 44px; height: 44px; border-radius: 50%; font-size: 1.6rem; color: var(--navy-deep); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.2s, transform 0.2s; z-index: 2; box-shadow: 0 2px 8px rgba(0,0,0,0.2); line-height: 1; }
   .carousel-btn:hover { background: var(--gold); transform: translateY(-50%) scale(1.08); }
@@ -646,21 +646,27 @@
   <p style="color: var(--text-muted); margin-bottom: 1.5rem;">A visual album from recent international engagements — ITU-T SG17 Geneva, Duke University, University of Portsmouth, UAE Cyber Security Council (CPLP cooperation), and the National Cybersecurity Committee (CNCiber / GSI-PR).</p>
   <div class="carousel" id="carousel">
     <div class="carousel-track" id="carouselTrack">
-      <figure class="carousel-slide"><img src="photos/01.jpg" alt="ITU-T SG17 Geneva — Brazil seat" loading="lazy"><figcaption>ITU-T SG17 · Geneva — representing Brazil</figcaption></figure>
-      <figure class="carousel-slide"><img src="photos/02.jpg" alt="Duke University cohort" loading="lazy"><figcaption>Duke University · International Visiting Research Scholar cohort, 2026</figcaption></figure>
-      <figure class="carousel-slide"><img src="photos/03.jpg" alt="CCEC panel at University of Portsmouth" loading="lazy"><figcaption>15th CCEC · University of Portsmouth, UK (2026)</figcaption></figure>
-      <figure class="carousel-slide"><img src="photos/04.jpg" alt="ITU-T SG17 plenary" loading="lazy"><figcaption>ITU-T SG17 Plenary · Geneva</figcaption></figure>
-      <figure class="carousel-slide"><img src="photos/05.jpg" alt="ITU-T SG17 outdoor group" loading="lazy"><figcaption>ITU-T SG17 delegates · ITU headquarters, Geneva</figcaption></figure>
-      <figure class="carousel-slide"><img src="photos/06.jpg" alt="With ITU-T SG17 Chair and Brazilian flag" loading="lazy"><figcaption>With the ITU-T SG17 Chair, holding the Brazilian flag</figcaption></figure>
-      <figure class="carousel-slide"><img src="photos/07.jpg" alt="CNCiber ReGIC meeting at GSI-PR" loading="lazy"><figcaption>CNCiber / ReGIC coordination meeting · GSI-PR, Brasília</figcaption></figure>
-      <figure class="carousel-slide"><img src="photos/08.jpg" alt="Brazilian delegation desk at ITU" loading="lazy"><figcaption>At the Brazilian delegation desk · ITU, Geneva</figcaption></figure>
-      <figure class="carousel-slide"><img src="photos/09.jpg" alt="With CPLP African regulators and UAE Cyber Security Council" loading="lazy"><figcaption>With CPLP African regulators · UAE Cyber Security Council (Abu Dhabi, Nov 2024)</figcaption></figure>
-      <figure class="carousel-slide"><img src="photos/10.jpg" alt="CPLP cooperation group with ITU Cybersecurity Division" loading="lazy"><figcaption>CPLP cooperation group with ITU Cybersecurity Division · Abu Dhabi</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/01.jpg" alt="IEEE WPMC 2026 Natal" loading="lazy"><figcaption>IEEE WPMC 2026 · Natal, Brazil — plenary presentation</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/02.jpg" alt="EuCNC &amp; 6G Summit 2026 Málaga" loading="lazy"><figcaption>IEEE EuCNC &amp; 6G Summit 2026 · Málaga, Spain</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/03.jpg" alt="15th CCEC Portsmouth" loading="lazy"><figcaption>15th CCEC · University of Portsmouth, UK — Federated Learning for Cybersecurity</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/04.jpg" alt="Duke University lecture on IoMT" loading="lazy"><figcaption>Duke University · lecture on Cybersecurity, Regulation and AI in the Internet of Medical Things (April 2026)</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/05.jpg" alt="Duke IoMT framework" loading="lazy"><figcaption>Duke University · research on AI Cybersecurity Frameworks for Healthcare</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/06.jpg" alt="Mentoring Duke M.Eng. student" loading="lazy"><figcaption>Duke University · mentoring M.Eng. Cybersecurity student</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/07.jpg" alt="ITU-T SG17 Brazilian delegation" loading="lazy"><figcaption>ITU-T SG17 · Geneva — Brazilian delegation</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/08.jpg" alt="ITU-T SG17 plenary BRÉSIL desk" loading="lazy"><figcaption>ITU-T SG17 plenary · Geneva (BRÉSIL desk, alongside China Mobile)</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/09.jpg" alt="ITU-T SG17 with Chair and Brazilian flag" loading="lazy"><figcaption>ITU-T SG17 · with the Study Group Chair, holding the Brazilian flag</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/10.jpg" alt="ITU-T SG17 delegates group photo" loading="lazy"><figcaption>ITU-T SG17 · official plenary delegates photo, Geneva</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/11.jpg" alt="ITU headquarters in Geneva" loading="lazy"><figcaption>ITU headquarters · Geneva, Switzerland</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/12.jpg" alt="GISEC Global 2025 Dubai" loading="lazy"><figcaption>GISEC Global 2025 · Dubai, UAE — delegate representing ANATEL</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/13.jpg" alt="ITU-D Cyberdrill with Brazilian flag" loading="lazy"><figcaption>ITU-D Regional CyberDrill · international cooperation with the Brazilian flag</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/14.jpg" alt="Futurecom cybersecurity panel" loading="lazy"><figcaption>Futurecom · cybersecurity panel, São Paulo</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/15.jpg" alt="International symposium" loading="lazy"><figcaption>International scientific symposium — delegate attendance</figcaption></figure>
+      <figure class="carousel-slide"><img src="photos/16.jpg" alt="Historical — first international presentation, 2006" loading="lazy"><figcaption>Early-career international presentation on 3G WCDMA / 3.5G Enhanced Uplink techniques (2006)</figcaption></figure>
     </div>
     <button class="carousel-btn prev" id="carPrev" aria-label="Previous">&lsaquo;</button>
     <button class="carousel-btn next" id="carNext" aria-label="Next">&rsaquo;</button>
     <div class="carousel-dots" id="carDots"></div>
-    <div class="carousel-counter" id="carCounter">1 / 10</div>
+    <div class="carousel-counter" id="carCounter">1 / 16</div>
   </div>
   <p style="text-align: center; color: var(--text-muted); font-size: 0.85rem; margin-top: 1rem;">Auto-plays every 5s · click dots or arrows to navigate · pauses on hover.</p>
 </section>
